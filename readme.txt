@@ -6,8 +6,8 @@ License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.4
 Requires at least: 3.8
-Tested up to: 7.1
-Stable tag: 1.4.3
+Tested up to: 7.2
+Stable tag: 1.4.4
 
 Connect to the Datafeedr API.
 
@@ -73,6 +73,9 @@ Our support area can be found here: [https://datafeedrapi.helpscoutdocs.com/](ht
 4. Account usage overview
 
 == Changelog ==
+
+= 1.4.4 - 2026/12/07 =
+* Updated "tested up to" value
 
 = 1.4.3 - 2026/10/05 =
 * Security: The search form AJAX handler now requires a valid nonce and the `edit_posts` capability (filterable via `dfrapi_search_form_capability`). Previously any logged-in user could call it.
